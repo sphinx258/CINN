@@ -1,0 +1,4 @@
+Image 0 :
+psnr_cover_acover=53.65876890934417,ssim_cover_acover=0.9999788612824229,lpips_cover_acover=0.0,psnr_acover_stego=4.820596246575985,ssim_acover_stego=9.966118209559314e-05,lpips_acover_stego=0.0,psnr_secret_rsecret=5.603469181531214,ssim_secret_rsecret=-0.009254725282221694,lpips_secret_rsecret=0.0
+Average :
+psnr_cover_acover=53.65876890934417,ssim_cover_acover=0.9999788612824229,lpips_cover_acover=0.0,psnr_acover_stego=4.820596246575985,ssim_acover_stego=9.966118209559314e-05,lpips_acover_stego=0.0,psnr_secret_rsecret=5.603469181531214,ssim_secret_rsecret=-0.009254725282221694,lpips_secret_rsecret=0.0
